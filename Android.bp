@@ -955,8 +955,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.qti.hardware.tui_comm@1.0-vendor",
-	stem: "vendor.qti.hardware.tui_comm@1.0",
+	name: "vendor.qti.hardware.tui_comm@1.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3497,8 +3496,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.dpm.api@1.0-vendor",
-	stem: "com.qualcomm.qti.dpm.api@1.0",
+	name: "com.qualcomm.qti.dpm.api@1.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3515,8 +3513,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.imscmservice@1.0-vendor",
-	stem: "com.qualcomm.qti.imscmservice@1.0",
+	name: "com.qualcomm.qti.imscmservice@1.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3533,8 +3530,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.imscmservice@2.0-vendor",
-	stem: "com.qualcomm.qti.imscmservice@2.0",
+	name: "com.qualcomm.qti.imscmservice@2.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3551,8 +3547,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.imscmservice@2.1-vendor",
-	stem: "com.qualcomm.qti.imscmservice@2.1",
+	name: "com.qualcomm.qti.imscmservice@2.1",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3569,8 +3564,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.imscmservice@2.2-vendor",
-	stem: "com.qualcomm.qti.imscmservice@2.2",
+	name: "com.qualcomm.qti.imscmservice@2.2",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3587,8 +3581,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.uceservice@2.0-vendor",
-	stem: "com.qualcomm.qti.uceservice@2.0",
+	name: "com.qualcomm.qti.uceservice@2.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3605,8 +3598,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.uceservice@2.1-vendor",
-	stem: "com.qualcomm.qti.uceservice@2.1",
+	name: "com.qualcomm.qti.uceservice@2.1",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3623,8 +3615,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.uceservice@2.2-vendor",
-	stem: "com.qualcomm.qti.uceservice@2.2",
+	name: "com.qualcomm.qti.uceservice@2.2",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -3641,8 +3632,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "com.qualcomm.qti.uceservice@2.3-vendor",
-	stem: "com.qualcomm.qti.uceservice@2.3",
+	name: "com.qualcomm.qti.uceservice@2.3",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -5744,8 +5734,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.qti.hardware.alarm@1.0-vendor",
-	stem: "vendor.qti.hardware.alarm@1.0",
+	name: "vendor.qti.hardware.alarm@1.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -6663,8 +6652,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.qti.imsrtpservice@3.0-vendor",
-	stem: "vendor.qti.imsrtpservice@3.0",
+	name: "vendor.qti.imsrtpservice@3.0",
 	owner: "xiaomi",
 	strip: {
 		none: true,
@@ -6775,7 +6763,7 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
-	name: "dirac_resource-vendor",
+	name: "dirac_resource",
 	filename: "dirac_resource.so",
 	owner: "xiaomi",
 	src: "proprietary/vendor/lib/rfsa/adsp/dirac_resource.so",
